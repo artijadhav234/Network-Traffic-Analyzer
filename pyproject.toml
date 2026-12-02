@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "network-traffic-analyzer"
+version = "1.0.0"
+description = "Capture and analyze TCP, UDP, DNS, HTTP and TLS network traffic."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["networking", "packet-capture", "pcap", "dns", "http", "tcp", "security"]
+dependencies = []
+
+[project.optional-dependencies]
+scapy = ["scapy>=2.5"]
+
+[project.scripts]
+netanalyzer = "netanalyzer.cli:main"
+
+[tool.setuptools]
+packages = ["netanalyzer"]
